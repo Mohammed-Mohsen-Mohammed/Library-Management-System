@@ -31,6 +31,6 @@ A simple **Library Management System** built in **C++** that allows users to man
 2. Open the project in your IDE (e.g., Code::Blocks, Visual Studio, or VS Code).
 
 3. Compile and run :
-   g++ main.cpp -o library
+   g++ Library Management System.cpp -o library
    ./library
 
